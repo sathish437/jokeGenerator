@@ -1,5 +1,6 @@
+{
 
-  [
+  "jokes":[
 
 {"id":1,"setup":"Mousetrap-la cheese vechuruken","punch":"Mouse-ku VIP seat irukkanum da!"},
 {"id":2,"setup":"Friend: Nei exam epdi pass aayita?","punch":"Google + copy paste combo da!"},
@@ -53,3 +54,4 @@
 {"id":50,"setup":"Teacher: Notes explain pannitu iruka?","punch":"Mind full… class zero!"}
 
 ]
+}
