@@ -4,7 +4,7 @@ let generate=document.getElementById("generate")
 let joke=document.getElementById("joke")
 async function generateBtn() {
   try{
-    let jokes=await fetch('http://localhost:3000/jokes')
+    let jokes=await fetch('https://jokegenerator-2-cxfm.onrender.com/jokes')
     let res=await jokes.json()
     gntJoke(res)
   }catch(err){
