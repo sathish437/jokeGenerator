@@ -3,12 +3,18 @@ import './style.css'
 let generate=document.getElementById("generate")
 let joke=document.getElementById("joke")
 async function generateBtn() {
+  joke.innerHTML = 'Loading data...<br/>Please wait while data is loading.'
   try{
     let jokes=await fetch('https://jokegenerator-2-cxfm.onrender.com/jokes')
+    if (!jokes.ok) {
+      throw new Error(`HTTP error! status: ${jokes.status}`)
+    }
     let res=await jokes.json()
+    joke.innerHTML = 'Joke For You'
     gntJoke(res)
   }catch(err){
     console.log('error found',err)
+    joke.innerHTML = 'Error loading data. Please try again.'
   }
 }
 function gntJoke(res){
